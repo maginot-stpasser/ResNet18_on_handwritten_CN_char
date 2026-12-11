@@ -1,0 +1,15 @@
+# char images
+source/
+Traditional Chinese Handwriting Dataset/
+cleaned_chars/
+extra_chars_1/
+extra_chars_2/
+old_train_chars_64/
+OM/
+
+datasets/
+models/
+
+submission/
+
+index.json
