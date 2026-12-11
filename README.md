@@ -31,9 +31,9 @@ which was developed by the __AI . FREE Team__ from the [STUST EECS_Chinese MNIST
     - A total of 632 character images were extracted from the TCHD (training, validation and test set) (see acknowledgements section above)
     - Electronic writing
   - Two extra sets of 48 handwritten characters were used for test and demonstration
-    - Pen and papaer
+    - Pen and paper
   - ### Split
-    - To counter the slight imbalance in the dataset from STUST, a random split is employed on the , with an even distribution across targets.
+    - To counter the slight imbalance in the dataset from STUST, a random split is employed on it, with an even distribution across targets.
 ``` 
 __TCHD__
 Total available images: 632 images
@@ -44,7 +44,7 @@ Validation set:         60  images  (5)
 Test set:               60  images  (5)
 Not used:               32  images
 
-__Extra__ pen and peper sets
+__Extra__ pen and paper sets
 Test set 1:             48  images  (4)
 Test set 2:             48  images  (4)
 ```
@@ -67,8 +67,8 @@ Extra sets:
         3. Otsu 
         4. MorphT
         5. To RGB (3 channels)
-    5. Datatype to float32 + scale
-    6. Normalisation using training mean and std
+    6. Datatype to float32 + scale
+    7. Normalisation using training mean and std
 ```
 
 ### 3. Model declaration
@@ -104,7 +104,7 @@ scheduler = torch.optim.lr_scheduler.CosineAnnealingLR(
     1. Accuracy
     2. Loss
     3. F1 score
-  - Final batch validation and test results:
+  - Final epoch validation and test results:
 ```
 Validation Error: 
  Accuracy: 100.0%, Avg loss: 0.005695 
